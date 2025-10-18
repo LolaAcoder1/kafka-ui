@@ -59,7 +59,7 @@ We extend our gratitude to Provectus for their past support in groundbreaking wo
 * **Role-Based Access Control** – [Manage granular UI permissions](https://ui.docs.kafbat.io/configuration/rbac-role-based-access-control) with RBAC.
 * **Data Masking** – [Obfuscate sensitive data](https://ui.docs.kafbat.io/configuration/data-masking) in topic messages to enhance privacy and compliance.
 * **MCP Server** - [Model Context Protocol](https://ui.docs.kafbat.io/faq/mcp) Server
-
+* **Tip:** You can use filters to narrow down displayed data and focus on specific topics.
 
 ## Feature overview
 
